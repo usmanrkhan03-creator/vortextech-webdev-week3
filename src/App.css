@@ -1,0 +1,193 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.page {
+  min-height: 100vh;
+  background: #F2F1EB;
+  display: flex;
+  justify-content: center;
+  padding: 56px 20px;
+  font-family: 'Inter', sans-serif;
+  color: #23262B;
+}
+
+.pad {
+  width: 100%;
+  max-width: 480px;
+  background: #FFFFFF;
+  border-radius: 6px;
+  box-shadow: 0 1px 2px rgba(35,38,43,.06), 0 10px 30px rgba(35,38,43,.09);
+  position: relative;
+  padding: 0 28px 28px;
+}
+
+.pad::before {
+  content: "";
+  position: absolute;
+  top: 0; bottom: 0; left: 46px;
+  width: 2px;
+  background: #C1443B;
+  opacity: .55;
+}
+
+.tear {
+  height: 14px;
+  background:
+    radial-gradient(circle at 10px 0, transparent 6px, #F2F1EB 6.5px) top,
+    #FFFFFF;
+  background-size: 20px 14px;
+  background-repeat: repeat-x;
+  border-radius: 6px 6px 0 0;
+}
+
+.pad-head {
+  padding: 22px 0 18px 34px;
+  border-bottom: 1px solid #E4E1D8;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.pad-head h1 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: 22px;
+  letter-spacing: -.01em;
+  margin: 0;
+}
+
+.pad-head .count {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 12.5px;
+  color: #6B6F76;
+}
+
+.input-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 20px 0 20px 34px;
+}
+
+.input-rule {
+  font-family: 'IBM Plex Mono', monospace;
+  color: #C1443B;
+  font-size: 15px;
+}
+
+.input-row input {
+  flex: 1;
+  border: none;
+  border-bottom: 1.5px solid #E4E1D8;
+  padding: 8px 2px;
+  font-size: 15px;
+  font-family: 'Inter', sans-serif;
+  background: transparent;
+  outline: none;
+  color: #23262B;
+}
+
+.input-row input::placeholder {
+  color: #A8ABB1;
+}
+
+.input-row input:focus {
+  border-color: #23262B;
+}
+
+.input-row button {
+  background: #23262B;
+  color: #FAFAF8;
+  border: none;
+  padding: 9px 18px;
+  border-radius: 5px;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background .15s;
+}
+
+.input-row button:hover {
+  background: #C1443B;
+}
+
+.task-list {
+  list-style: none;
+  margin: 0 0 0 34px;
+  padding: 0;
+}
+
+.task-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 0;
+  border-bottom: 1px dashed #E4E1D8;
+}
+
+.task-row:last-child {
+  border-bottom: none;
+}
+
+.task-row input[type="checkbox"] {
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+  accent-color: #3F7D58;
+}
+
+.task-row span:not(.task-time) {
+  flex: 1;
+  font-size: 15px;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: #9A9D9D;
+}
+
+.task-time {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 11.5px;
+  color: #ABAFA9;
+  flex-shrink: 0;
+}
+
+.delete {
+  flex-shrink: 0;
+  background: none;
+  border: none;
+  color: #C7C4B9;
+  font-size: 13px;
+  cursor: pointer;
+  padding: 4px 6px;
+  transition: color .15s;
+}
+
+.delete:hover {
+  color: #C1443B;
+}
+
+.empty {
+  margin: 30px 0 10px 34px;
+  color: #9A9D9D;
+}
+
+.empty p {
+  font-size: 15px;
+  margin: 0 0 4px;
+  color: #6B6F76;
+  font-weight: 500;
+}
+
+.empty span {
+  font-size: 13px;
+}
